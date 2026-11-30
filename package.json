@@ -1,0 +1,24 @@
+{
+  "name": "bh-repositore",
+  "version": "1.0.0",
+  "description": "**Nome:** Ana Carolina Viana Ribeiro",
+  "main": "index.js",
+  "scripts": {
+  "start": "json-server db/db.json --port 3000"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anacarolinavr/bh-repositore.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anacarolinavr/bh-repositore/issues"
+  },
+  "homepage": "https://github.com/anacarolinavr/bh-repositore#readme",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
