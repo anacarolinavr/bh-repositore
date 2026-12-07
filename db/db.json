@@ -369,6 +369,17 @@
       "id": "Nb_ftdp5a1c"
     }
   ],
-  "favoritos": [],
-  "$schema": "./node_modules/json-server/schema.json"
+  "meusFavoritos": [
+    {
+      "userId": "1",
+      "lugarId": "1",
+      "id": "97mu5E6dIoU"
+    },
+    {
+      "userId": "1",
+      "lugarId": "2",
+      "id": "_8PYGy4WUFM"
+    }
+  ],
+  "$schema": "../node_modules/json-server/schema.json"
 }
